@@ -78,8 +78,8 @@ content:
   - title: Award
     layout: text
     content: | # this will include new lines to allow paragraphs
-      - [WSN-IoT AWARD 2019 最優秀賞](https://www.sfc.keio.ac.jp/news/013477.html)
-      - [2018年度人工知能学会全国大会全国大会学生奨励賞](https://www.sfc.keio.ac.jp/news/013478.html)
+      - [WSN-IoT AWARD 2019 最優秀賞](https://www.keio.ac.jp/ja/sfc-pem/news/20190626-1/)
+      - [2018年度人工知能学会全国大会全国大会学生奨励賞](https://www.keio.ac.jp/ja/sfc-pem/news/20190626-2/)
   - title: Publications
     layout: text
     content: | # this will include new lines to allow paragraphs
