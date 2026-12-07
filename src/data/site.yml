@@ -1,117 +1,113 @@
 about_content: |
-  現在AIエージェントエンジニアリングに関わるエンジニア。2026年9月に博士号（政策・メディア）取得。業務では、AIコーディングエージェント（Claude Code）を前提とした開発工程・チーム体制の設計と部内展開、マルチエージェント・RAGによるエージェントの構築と評価、AI-OCR・VLM・CUAによる業務代替の検証に従事。それ以前は機械学習・コンピュータビジョン分野の研究開発に携わる。
+  AIエージェントの開発と評価に取り組むエンジニア。2026年9月に博士号（政策・メディア）取得。業務では、生成AIシステムの技術検証と顧客PoCを担当し、AIコーディングエージェント（Claude Code）を前提とした開発工程・チーム体制の設計と部内展開、マルチエージェント・RAGの構築と評価、AI-OCR・VLM・CUAによる業務代替の検証に従事。
 
-  2020年に修士号取得後、東京ガスiネット株式会社にてWebアプリケーションフレームワークの維持管理に従事。同年より慶應義塾大学大学院政策・メディア研究科博士課程に進学し、機械学習とIoTを活用したリアルタイム都市データの取得・利活用を研究。2023年よりティアンドエス株式会社機械学習エンジニアとして、深層学習アプリケーションの研究開発およびチームマネジメントを担当。2024年より麗澤大学研究員として、ゴミ排出行動のリアルタイムセンシングとゲーミフィケーションによる行動変容促進の研究開発に従事。2025年3月よりBIPROGY株式会社にて、AIエージェントやRAGを中心とする生成AIシステムの技術検証と顧客PoCに従事。
-
-  2018年度人工知能学会全国大会学生奨励賞、2019年度WSN-IoT AWARD 最優秀賞をそれぞれ受賞。2019年度Sylff Fellowship、2021年度博士課程学生研究支援プログラム採択。2017年度学部・大学院修士4年一貫教育プログラムに採択され、学士号を3年、修士号を1年で取得。
+  それ以前は、機械学習・コンピュータビジョン分野の研究開発に従事。物体検出によるゴミ排出量のセンシングや、動画処理向け深層学習モデルの高速化を研究し、成果はACM SenSys 2025などで発表。
 content:
-  - title: Work Experience # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: Work Experience
+    layout: list
     content:
-      - layout: left
-        title: BIPROGY
+      - title: BIPROGY
         sub_title: AIエージェントエンジニア
         caption: 2025.3 - 現在
-        description: | # this will include new lines to allow paragraphs
+        description: |
           - 概要：生成AIを活用したシステムの技術検証と顧客PoCを担当。Azure・AWS上での設計から実装・評価まで一貫して従事。
-          - AIコーディングエージェントを前提とした開発：Claude Codeの指示ファイル・skills・hooks・権限設定によるハーネスを設計・運用し、計画・承認・テスト先行の実装・レビューの開発手順を確立。自律度に応じたループ制御（停止条件・予算の上限・承認点）を設計（harness & loop engineering）。
-          - 開発工程・チーム体制の体系化：「生成AIの導入後の律速は生成ではなく検証とレビュー」との分析に基づき、AIコーディングエージェントによる開発工程と、情報共有・チーム体制の体系を作成し、部内へ展開。
-          - AIエージェントの構築と評価：Microsoft Copilot Studioで社内ナレッジRAGとマルチエージェントを構築し、Direct Line APIによる無人評価で検証。開発ツール30種を評価し、ツール選定のフレームワークを作成。
-          - RAGシステムの開発・性能検証：セマンティック検索やリランキングを組み込んだRAGパイプラインを設計・実装し、評価フレームワーク（DeepEval）を用いて検索・生成品質を定量的に検証。
+          - AIコーディングエージェントを前提とした開発工程とチーム体制：Claude Codeの指示ファイル・skills・hooks・権限設定を設計・運用し、計画・承認・テスト先行の実装・レビューの開発手順を確立。エージェントが自律して動く範囲を、停止条件・予算の上限・承認点で制御する仕組みも設計。「生成AIの導入後の律速は生成ではなく検証とレビュー」との分析に基づき、開発工程と情報共有・チーム体制の体系を作成し、部内へ展開。
+          - AIエージェント・RAGの構築と評価：Microsoft Copilot Studioで社内ナレッジRAGとマルチエージェントを構築し、Direct Line APIによる無人評価で検証。セマンティック検索やリランキングを組み込んだRAGパイプラインを設計・実装し、評価フレームワーク（DeepEval）で検索・生成品質を定量的に検証。開発ツール30種を評価し、ツール選定のフレームワークを作成。
           - 生成AIによる業務代替の検証：顧客PoCで、AI-OCR・VLM・CUAとRPAによる業務代替の可否を検証し、方式間の比較評価を担当。
-      - layout: left
-        title: 麗澤大学
-        # link: www.reitaku-u.ac.jp/
-        # link_text: www.reitaku-u.ac.jp/
+      - title: 麗澤大学
         sub_title: 研究員
         caption: 2024.6 - 2025.2
-        description: | # this will include new lines to allow paragraphs
+        description: |
           - 概要：ゴミ排出行動のリアルタイムセンシング・トレース技術を構築し、細粒度かつ大規模なデータ収集、可視化、ゲーミフィケーションによる行動変容促進アプリの研究開発を担当。
           - ゴミ排出量センシングと可視化：清掃車のドライブレコーダー映像から、物体検出（YOLOv5）とIoUトラッキングによりゴミ排出量を取得するアルゴリズムを開発。低フレームレート（8fps）環境での比較検証に基づきSORTではなくIoU方式を採用し、F値を約3%向上。位置・時間情報と組み合わせた時空間可視化アプリも開発。
           - 動画処理向け深層学習モデルの高速化：フレーム間情報に基づき必要フレームのみを確率的に選択するアルゴリズムを開発し、精度低下を軽微に抑えつつ処理速度を92%向上。
           - 運用・マネジメント：GPUサーバ4台の構築・運用、メンバー4名の進捗管理およびミーティング運営。
-      - layout: left
-        title: ティアンドエス
-        # link: www.tecsvc.co.jp/
-        # link_text: www.tecsvc.co.jp
+      - title: ティアンドエス
         sub_title: 機械学習エンジニア
         caption: 2023.6 - 2024.5
-        description: | # this will include new lines to allow paragraphs
+        description: |
           - 概要：プロトタイプアプリの研究開発、技術調査、モデル検証を担当。
           - 電子回路基板の部品検出：物体検出モデル（YOLOX）で基板上の約30種類の部品を検出。高解像度画像での精度低下に対し画像分割手法を導入し、再現率を約30%向上。
           - 良品画像からの不良品データ生成：良品のRGB画像から不良品のRGB・白色・強調白色画像および高さデータを生成。DreamBooth Inpainting＋pix2pix＋Monodepth2を組み合わせた手法と、4種の画像をスタックした12チャネル入力の単一モデル（DeepFillv2）による手法を考案。
           - 2D/3D骨格データ抽出：複数カメラ映像からOpenPose・三角測量・RANSACにより3D骨格を抽出するアプリを開発。再投影2Dデータの高精度性に着目した半自動アノテーションツールも開発。
           - その他：自動運転向けマップ技術の調査（論文・企業動向の両面）、PointCLIPによる3Dデータ活用検証、GPUサーバ2台の運用、メンバー4名の進捗管理。
-      - layout: left
-        title: 東京ガスiネット
-        # link: www.tg-inet.co.jp
-        # link_text: www.tg-inet.co.jp
-        # sub_title: chief engineer
+      - title: 東京ガスiネット
+        sub_title: ソフトウェアエンジニア
         caption: 2020.4 - 2023.5
         description: |
-          - ソフトウェアエンジニアとしてWebアプリケーションフレームワークの運用保守を担当。博士課程での研究と並行して勤務。
-  - title: Education # Title for the section
-    layout: list # Type of content section (list/text)
+          - Webアプリケーションフレームワークの維持管理を担当。博士課程での研究と並行して勤務。
+      - title: 慶應義塾大学
+        sub_title: 教育アシスタント（SA・TA）
+        caption: 2017.9 - 2020.3
+  - title: Projects
+    layout: list
     content:
-      - layout: left
-        title: 慶應義塾大学大学院
+      - title: AIエージェント情報まとめ（個人開発）
+        caption: 2026.11 - 現在
+        description: |
+          - 概要：AIエージェント関連の注目記事を毎朝自動で収集・日本語で要約し、ブラウザで閲覧するアプリ。質問に応じた記事の収集と要約にも対応。
+          - 構成：TypeScript、Claude Agent SDK、Amazon Bedrock（Claude）。AWS Lambda（コンテナイメージ）・EventBridge Scheduler・DynamoDB・S3をCloudFormationで構築。
+          - CI/CD：GitHub Actionsで、push時のテスト・型検査と、OIDC認証によるAWSへのデプロイを自動化。
+          - 開発手順：要件定義から総合テストまでのV字モデルの工程で設計書・テスト設計書を作成し、要件IDとテストを対応付け。
+  - title: Education
+    layout: list
+    content:
+      - title: 慶應義塾大学大学院
         caption: 2020.4 - 2026.9
         sub_title: 政策・メディア研究科後期博士課程
-        description: | # this will include new lines to allow paragraphs
+        description: |
           - 2026年9月 博士号（政策・メディア）取得
           - 研究テーマ：深層学習モデルをエッジでリアルタイム処理するためのアルゴリズム研究。動画内で検出対象が存在しないフレームを確率的スケジューリングにより選択し、計数精度を維持したまま計算リソースを必要なフレームへ再配分する手法（JumpQ）を開発
           - 研究成果はACM SenSys 2025（センサネットワーク分野のトップ会議）にフルペーパーとして採択
-      - layout: left
-        title: 慶應義塾大学大学院
+      - title: 慶應義塾大学大学院
         caption: 2019.4 - 2020.3
         sub_title: 政策・メディア研究科修士課程
-        description: | # this will include new lines to allow paragraphs
+        description: |
           - 学部・大学院修士4年一貫教育プログラムにより、修士号を1年で取得
           - 研究テーマ：ゴミ計数アルゴリズムの改良および細粒度ゴミ排出量センシングシステムの実証研究。物体検出モデルとトラッキングアルゴリズムを改良し、藤沢市を走行する清掃車へセンシングシステムを導入して約1ヶ月の実証実験を実施。取得データを活用する可視化アプリケーションのプロトタイプも開発
-      - layout: left
-        title: 慶應義塾大学
+      - title: 慶應義塾大学
         caption: 2016.4 - 2019.3
         sub_title: 環境情報学部
-        description: | # this will include new lines to allow paragraphs
+        description: |
           - 学部・大学院修士4年一貫教育プログラムに採択され、学士号を3年で取得
           - 研究テーマ：細粒度ゴミ排出量センシング手法の研究。清掃車後方のドライブレコーダー映像に対し、エッジデバイス上で動作する物体検出ベースのゴミ袋計数アルゴリズム（DeepCounter）とGPSデータを組み合わせ、細粒度なゴミ排出量データを収集するシステムを研究開発
-  - title: Award
-    layout: text
-    content: | # this will include new lines to allow paragraphs
-      - [WSN-IoT AWARD 2019 最優秀賞](https://www.keio.ac.jp/ja/sfc-pem/news/20190626-1/)
-      - [2018年度人工知能学会全国大会全国大会学生奨励賞](https://www.keio.ac.jp/ja/sfc-pem/news/20190626-2/)
   - title: Publications
     layout: text
-    content: | # this will include new lines to allow paragraphs
-      - Kazuhiro Mikami, Wenhao Huang, Yin Chen, Jin Nakazawa. "JumpQ：Stochastic Scheduling to Accelerating Object-detection-driven Mobile Sensing on Object-sparse Video Data", In Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems (SenSys 25), pp.332-344, 2025. DOI:10.1145/3715014.3722047
-      - Kazuhiro Mikami, Wenhao Huang, Yin Chen, Jin Nakazawa. Demo：Stochastic Scheduling to Accelerating Mobile Sensing on Object-sparse Video Data. 22th Conference on the ACM MobiSys.
-      - Wenhao Huang, Kazuhiro Mikami, Yin Chen, and Jin Nakazawa. 2024. Real-Time Image-Based Automotive Sensing： A Practice on Fine-Grained Garbage Disposal. In Proceedings of the 13th International Conference on the Internet of Things (IoT 23). Association for Computing Machinery, New York, NY, USA, 138–145. https://doi.org/10.1145/3627050.362705
-      - 三上量弘, 陳 寅, 中澤 仁 “DeepCounter：深層学習を用いた細粒度なゴミ排出量データ収集手法”, 情報処理学会論文誌, 61(1), pp.36 - 48, 2020-01-1
-      - Kazuhiro Mikami, Yin Chen, Jin Nakazawa, Yasuhiro Iida, Yasunari Kishimoto, Yu Oya, “DeepCounter Using Deep Learning to Count Garbage Bags, 2018”, In the IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA), pp.1-10, 2018, DOI：10.1109/RTCSA.2018.00010
-      - Kazuhiro Mikami, Yin Chen, Jin Nakazawa "Poster:DeepCounter: Using Deep Learning to Count Garbage Bags", In The 16th ACM Conference on Embedded Networked Sensor Systems(SenSys 18), Nov, 2018, Shenzhen, China. DOI:10.1145/3274783.3275167
-      - 三上量弘, 河野慎, 陳寅,中澤 仁,“深層学習を用いたゴミ収集動画からゴミ袋個数の測定 “2018年度 人工知能学会全国大会（第32回) pp. 1-4
-      - M. Kawano, K. Mikami, S. Yokoyama, T. Yonezawa and J. Nakazawa, "Road marking blur detection with drive recorder," 2017 IEEE International Conference on Big Data (Big Data), Boston, MA, USA, 2017, pp. 4092-4097, doi: 10.1109/BigData.2017.8258427.
-  - title: Competitive Research Fund
+    content: |
+      - Kazuhiro Mikami, Wenhao Huang, Yin Chen, Jin Nakazawa. "JumpQ: Stochastic Scheduling to Accelerating Object-detection-driven Mobile Sensing on Object-sparse Video Data". In Proceedings of the 23rd ACM Conference on Embedded Networked Sensor Systems (SenSys '25), pp.332–344, 2025. DOI: 10.1145/3715014.3722047
+      - Kazuhiro Mikami, Wenhao Huang, Yin Chen, Jin Nakazawa. "Poster: Stochastic Scheduling on Object-sparse Video Data". In Proceedings of the 22nd Annual International Conference on Mobile Systems, Applications and Services (MobiSys '24), pp.714–715, 2024.
+      - Wenhao Huang, Kazuhiro Mikami, Yin Chen, Jin Nakazawa. "Real-Time Image-Based Automotive Sensing: A Practice on Fine-Grained Garbage Disposal". In Proceedings of the 13th International Conference on the Internet of Things (IoT '23), pp.138–145, 2023. DOI: 10.1145/3627050.3627058
+      - 三上量弘, 陳寅, 中澤仁. "DeepCounter：深層学習を用いた細粒度なゴミ排出量データ収集手法". 情報処理学会論文誌, 61(1), pp.36–48, 2020.
+      - Kazuhiro Mikami, Yin Chen, Jin Nakazawa, Yasuhiro Iida, Yasunari Kishimoto, Yu Oya. "DeepCounter: Using Deep Learning to Count Garbage Bags". In 2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA), pp.1–10, 2018. DOI: 10.1109/RTCSA.2018.00010
+      - Kazuhiro Mikami, Yin Chen, Jin Nakazawa. "Poster: DeepCounter: Using Deep Learning to Count Garbage Bags". In Proceedings of the 16th ACM Conference on Embedded Networked Sensor Systems (SenSys '18), pp.329–330, 2018. DOI: 10.1145/3274783.3275167
+      - 三上量弘, 河野慎, 陳寅, 中澤仁. "深層学習を用いたゴミ収集動画からゴミ袋個数の測定". 2018年度 人工知能学会全国大会（第32回）, pp.1–4, 2018.
+      - M. Kawano, K. Mikami, S. Yokoyama, T. Yonezawa, J. Nakazawa. "Road marking blur detection with drive recorder". In 2017 IEEE International Conference on Big Data (Big Data), pp.4092–4097, 2017. DOI: 10.1109/BigData.2017.8258427
+  - title: Awards and Grants
     layout: text
-    content: | # this will include new lines to allow paragraphs
-      - 2021年度　博士課程学生研究支援プログラム (1,200,000円)
+    content: |
+      - [WSN-IoT AWARD 2019 最優秀賞](https://www.keio.ac.jp/ja/sfc-pem/news/20190626-1/)
+      - [2018年度 人工知能学会全国大会 学生奨励賞](https://www.keio.ac.jp/ja/sfc-pem/news/20190626-2/)
+      - 2021年度 博士課程学生研究支援プログラム (1,200,000円)
       - 2019年度 森泰吉郎記念研究振興基金研究者育成費 (270,000円)
       - Sylff Fellowship 2019 (1,000,000円)
       - 山岸学生プロジェクト支援制度 2018 (240,000円)
+  - title: Talks
+    layout: text
+    content: |
+      - [細粒度ゴミ排出量データによる持続的都市創造(ORF2019)](https://www.youtube.com/watch?v=wFDw6fpStxs) <img src="images/youtube.png" width="2%">
+  - title: Certifications
+    layout: text
+    content: |
+      - TOEIC L&R 935（2016年10月）
+      - G検定（2023年4月）
+      - 基本情報技術者試験（2023年4月）
   - title: Skill
     layout: text
-    content: | # this will include new lines to allow paragraphs
+    content: |
       - 生成AI・AIエージェント：LLM、VLM、CUA、RAG、マルチエージェント、プロンプトエンジニアリング、Claude Code、Copilot Studio、LangChain、LangGraph、DeepEval
       - 機械学習・画像認識：物体検出（YOLOv5、YOLOX）、追跡（IoU、SORT）、3D骨格推定（OpenPose）、画像生成（DreamBooth、pix2pix、DeepFillv2）、深度推定（Monodepth2）
       - エッジAI：組込みGPU（Jetson）上の推論パイプライン、推論頻度の制御
       - クラウド：Azure（OpenAI、AI Document Intelligence、Container Apps、DevOps、Bicep）、AWS（Bedrock、Lambda、S3、API Gateway、DynamoDB、OpenSearch）
-      - 言語・フレームワーク：Python（FastAPI、Gradio、Streamlit、python-pptx）、C#（.NET、WinForms）
-      - 開発手法・環境：テスト駆動開発、CI（Azure DevOps）、Git、Linux、GPUサーバの構築・運用
-      - RDBMS(MySQL,PostgreSQL,SQLite)
-      - TOEIC 935（2016年10月）
-      - G検定（2023年4月）
-      - 基本情報技術者資格（2023年4月）
-  - title: Talks
-    layout: text
-    content: | # this will include new lines to allow paragraphs
-      - [細粒度ゴミ排出量データによる持続的都市創造(ORF2019)](https://www.youtube.com/watch?v=wFDw6fpStxs) <img src="images/youtube.png" width="2%">
+      - 言語・フレームワーク：TypeScript、Python（FastAPI、Gradio、Streamlit、python-pptx）、C#（.NET、WinForms）
+      - データベース：MySQL、PostgreSQL、SQLite
+      - 開発手法・環境：テスト駆動開発、CI/CD（GitHub Actions、Azure DevOps）、Git、Linux、GPUサーバの構築・運用
