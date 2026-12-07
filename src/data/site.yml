@@ -1,53 +1,5 @@
-# Site
-repository: KazuMika/KazuMika.github.io
-favicon: images/favicon.ico
-# resume
-# https://www.cakeresume.com/resume-editor/kazuhiro-mikami/edit
-# Content configuration version
-version: 2
-# Personal info
-name: 三上 量弘 (Kazuhiro Mikami)
-title: AI Engineer
-email: mkx1925@gmail.com
-website: www.kazumika.github.io/
-# Dark Mode (true/false/never)
-darkmode: false
-# Social links
-# twitter_username: facespics
-github_username: KazuMika
-facebook_username: quantan0
-orcid_username: 0009-0002-4896-9016
-# stackoverflow_username: "00000001"
-# dribbble_username: jekyll
-# flickr_username: jekyll
-# instagram_username: jameswgrant
-linkedin_username: kauzhiro-mikami-304526339
-# xing_username: jekyll
-# pinterest_username: jekyll
-# youtube_username: globalmtb
-# googleplus_username: +jekyll
-
-# Additional icon links
-additional_links:
-  - title: Google Scholar
-    icon: fa fa-google
-    url: https://scholar.google.com/citations?user=DGkjoqwAAAAJ&hl=ja&oi=sra
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
-
-# About Section
-# about_title: About Me
-about_profile_image: images/profile.jpg
-# profile:start（生成物。手で編集しない）
 about_content: |
-  現在AIエージェントエンジニアリングに関わるエンジニア。2026年9月に博士号（政策・メディア）取得（2026年6月 公聴会合格）。業務では、AIコーディングエージェント（Claude Code）を前提とした開発工程・チーム体制の設計と部内展開、マルチエージェント・RAGによるエージェントの構築と評価、AI-OCR・VLM・CUAによる業務代替の検証に従事。それ以前は機械学習・コンピュータビジョン分野の研究開発に携わる。
+  現在AIエージェントエンジニアリングに関わるエンジニア。2026年9月に博士号（政策・メディア）取得。業務では、AIコーディングエージェント（Claude Code）を前提とした開発工程・チーム体制の設計と部内展開、マルチエージェント・RAGによるエージェントの構築と評価、AI-OCR・VLM・CUAによる業務代替の検証に従事。それ以前は機械学習・コンピュータビジョン分野の研究開発に携わる。
 
   2020年に修士号取得後、東京ガスiネット株式会社にてWebアプリケーションフレームワークの維持管理に従事。同年より慶應義塾大学大学院政策・メディア研究科博士課程に進学し、機械学習とIoTを活用したリアルタイム都市データの取得・利活用を研究。2023年よりティアンドエス株式会社機械学習エンジニアとして、深層学習アプリケーションの研究開発およびチームマネジメントを担当。2024年より麗澤大学研究員として、ゴミ排出行動のリアルタイムセンシングとゲーミフィケーションによる行動変容促進の研究開発に従事。2025年3月よりBIPROGY株式会社にて、AIエージェントやRAGを中心とする生成AIシステムの技術検証と顧客PoCに従事。
 
@@ -106,7 +58,7 @@ content:
         caption: 2020.4 - 2026.9
         sub_title: 政策・メディア研究科後期博士課程
         description: | # this will include new lines to allow paragraphs
-          - 2026年6月 博士公聴会合格、2026年9月 博士号（政策・メディア）取得
+          - 2026年9月 博士号（政策・メディア）取得
           - 研究テーマ：深層学習モデルをエッジでリアルタイム処理するためのアルゴリズム研究。動画内で検出対象が存在しないフレームを確率的スケジューリングにより選択し、計数精度を維持したまま計算リソースを必要なフレームへ再配分する手法（JumpQ）を開発
           - 研究成果はACM SenSys 2025（センサネットワーク分野のトップ会議）にフルペーパーとして採択
       - layout: left
@@ -163,19 +115,3 @@ content:
     layout: text
     content: | # this will include new lines to allow paragraphs
       - [細粒度ゴミ排出量データによる持続的都市創造(ORF2019)](https://www.youtube.com/watch?v=wFDw6fpStxs) <img src="images/youtube.png" width="2%">
-# profile:end
-# Footer
-footer_show_references: true
-# references_title: References on request (Override references text)
-
-# Build settings
-remote_theme: sproogen/resume-theme
-sass:
-  sass_dir: _sass
-  style: compressed
-plugins:
-  - jekyll-seo-tag
-exclude:
-  - CLAUDE.md
-  - Gemfile
-  - Gemfile.lock

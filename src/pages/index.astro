@@ -1,0 +1,124 @@
+---
+import { marked } from 'marked';
+import site from '../data/site.yml';
+
+// 連絡先とリンク（原本の site.yml の対象外）
+const name = '三上 量弘 (Kazuhiro Mikami)';
+const role = 'AI Engineer';
+const links = [
+  { label: 'Email', url: 'mailto:mkx1925@gmail.com' },
+  { label: 'GitHub', url: 'https://github.com/KazuMika' },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/kauzhiro-mikami-304526339' },
+  { label: 'Google Scholar', url: 'https://scholar.google.com/citations?user=DGkjoqwAAAAJ&hl=ja&oi=sra' },
+  { label: 'ORCID', url: 'https://orcid.org/0009-0002-4896-9016' },
+  { label: 'Facebook', url: 'https://www.facebook.com/quantan0' },
+];
+const md = (s = '') => marked.parse(s);
+const id = (t) => t.toLowerCase().replace(/\s+/g, '-');
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{name}</title>
+    <meta name="description" content={`${name} - ${role}`} />
+    <link rel="icon" href="/images/favicon.ico" />
+  </head>
+  <body>
+    <header class="hero">
+      <img class="avatar" src="/images/profile.jpg" alt={name} width="160" height="160" />
+      <div>
+        <h1>{name}</h1>
+        <p class="role">{role}</p>
+        <ul class="links">
+          {links.map((l) => <li><a href={l.url} rel="me noopener" target={l.url.startsWith('http') ? '_blank' : undefined}>{l.label}</a></li>)}
+        </ul>
+      </div>
+    </header>
+    <nav class="toc">
+      <a href="#about">About</a>
+      {site.content.map((s) => <a href={`#${id(s.title)}`}>{s.title}</a>)}
+    </nav>
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <div class="prose" set:html={md(site.about_content)} />
+      </section>
+      {site.content.map((s) => (
+        <section id={id(s.title)}>
+          <h2>{s.title}</h2>
+          {s.layout === 'list' ? (
+            <ol class="timeline">
+              {s.content.map((e) => (
+                <li>
+                  <p class="period">{e.caption}</p>
+                  <div>
+                    <h3>{e.title}</h3>
+                    {e.sub_title && <p class="sub">{e.sub_title}</p>}
+                    <div class="prose" set:html={md(e.description)} />
+                  </div>
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <div class="prose" set:html={md(s.content)} />
+          )}
+        </section>
+      ))}
+    </main>
+    <footer>© {new Date().getFullYear()} Kazuhiro Mikami</footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg: #fafaf7; --fg: #1f2328; --muted: #5d6470; --line: #e3e3dc; --accent: #2f5d8a; --card: #fff;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16161d; --fg: #dcd7ba; --muted: #9a9a8c; --line: #2a2a37; --accent: #7e9cd8; --card: #1f1f28; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 52rem; padding: 3rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.85 system-ui, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+    font-feature-settings: "palt";
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .hero { display: flex; gap: 2rem; align-items: center; flex-wrap: wrap; }
+  .avatar { border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+  h1 { font-size: 1.9rem; line-height: 1.3; margin: 0; letter-spacing: .02em; }
+  .role { color: var(--muted); margin: .25rem 0 .75rem; font-weight: 600; }
+  .links { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
+  .links a {
+    display: inline-block; padding: .15rem .75rem; border: 1px solid var(--line); border-radius: 999px;
+    font-size: .85rem; text-decoration: none; background: var(--card);
+  }
+  .links a:hover { border-color: var(--accent); }
+  .toc {
+    position: sticky; top: 0; z-index: 1; display: flex; gap: 1.25rem; overflow-x: auto;
+    margin: 2.5rem -1.25rem 0; padding: .75rem 1.25rem; background: var(--bg); border-bottom: 1px solid var(--line);
+    font-size: .85rem; white-space: nowrap;
+  }
+  .toc a { color: var(--muted); text-decoration: none; }
+  .toc a:hover { color: var(--accent); }
+  section { padding-top: 2.5rem; scroll-margin-top: 3rem; }
+  h2 { font-size: 1.25rem; margin: 0 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--fg); display: inline-block; }
+  h3 { font-size: 1.05rem; margin: 0; }
+  .sub { margin: 0; color: var(--muted); font-size: .9rem; }
+  .timeline { list-style: none; padding: 0; margin: 0; }
+  .timeline > li { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  .timeline > li:first-child { border-top: 0; }
+  .period { margin: 0; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .prose ul { padding-left: 1.2rem; margin: .5rem 0 0; }
+  .prose li { margin: .3rem 0; }
+  .prose p { margin: 0 0 1rem; }
+  .prose img { height: 1em; width: auto; vertical-align: -0.1em; }
+  footer { margin-top: 4rem; color: var(--muted); font-size: .8rem; text-align: center; }
+  @media (max-width: 640px) {
+    .timeline > li { grid-template-columns: 1fr; gap: .25rem; }
+    .hero { gap: 1.25rem; }
+  }
+</style>

@@ -8,4 +8,4 @@
 
 ## 生成物
 
-- `_config.yml` の `# profile:start` と `# profile:end` の間（`about_content` と `content`）は、非公開の別リポジトリにある原本からの生成物。手での編集は禁止で、変更は原本の側で実施
+- `src/data/site.yml` は、非公開の別リポジトリにある原本からの生成物。手での編集は禁止で、変更は原本の側で実施

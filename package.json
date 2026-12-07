@@ -1,0 +1,17 @@
+{
+  "name": "site",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "marked": "^18.4.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-yaml": "^5.1.0"
+  }
+}
