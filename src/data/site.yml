@@ -80,7 +80,7 @@ content:
       - 三上量弘, 陳寅, 中澤仁. "DeepCounter：深層学習を用いた細粒度なゴミ排出量データ収集手法". 情報処理学会論文誌, 61(1), pp.36–48, 2020.
       - Kazuhiro Mikami, Yin Chen, Jin Nakazawa, Yasuhiro Iida, Yasunari Kishimoto, Yu Oya. "DeepCounter: Using Deep Learning to Count Garbage Bags". In 2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA), pp.1–10, 2018. DOI: 10.1109/RTCSA.2018.00010
       - Kazuhiro Mikami, Yin Chen, Jin Nakazawa. "Poster: DeepCounter: Using Deep Learning to Count Garbage Bags". In Proceedings of the 16th ACM Conference on Embedded Networked Sensor Systems (SenSys '18), pp.329–330, 2018. DOI: 10.1145/3274783.3275167
-      - 三上量弘, 河野慎, 陳寅, 中澤仁. "深層学習を用いたゴミ収集動画からゴミ袋個数の測定". 2018年度 人工知能学会全国大会（第32回）, pp.1–4, 2018.
+      - 三上量弘, 河野慎, 陳寅, 中澤仁. "深層学習を用いたゴミ収集動画からゴミ袋個数の測定". 2018年度 人工知能学会全国大会（第32回）, pp.1–4, 2018. DOI: 10.11517/pjsai.jsai2018.0_2a201
       - M. Kawano, K. Mikami, S. Yokoyama, T. Yonezawa, J. Nakazawa. "Road marking blur detection with drive recorder". In 2017 IEEE International Conference on Big Data (Big Data), pp.4092–4097, 2017. DOI: 10.1109/BigData.2017.8258427
   - title: Awards and Grants
     layout: text
